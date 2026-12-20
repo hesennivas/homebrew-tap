@@ -1,13 +1,13 @@
 cask "browserer" do
-  version "0.0.1-20261220165833"
-  sha256 "441bdec5b89205550edf8a44a755d20bffc96e10e17525d8246a7d6a66d2230d"
+  version "0.0.1-20261220221908"
+  sha256 "cf3c25ff6ce84ee524ff56e6dba6ef8dc9fc9f24c4e217d719ffb0725c13abc8"
 
   url "https://github.com/hesennivas/browserer/releases/download/v#{version}/Browserer-#{version}.dmg"
   name "browserer"
   desc "Browser picker and link router"
   homepage "https://github.com/hesennivas/browserer"
 
-  auto_updates false
+  auto_updates true
   depends_on macos: ">= :sonoma"
 
   app "Browserer.app"
@@ -16,6 +16,7 @@ cask "browserer" do
     "~/.config/browserer",
     "~/Library/Caches/com.hesennivas.browserer",
     "~/Library/Caches/com.hesennivas.browserer.settings",
+    "~/Library/HTTPStorages/com.hesennivas.browserer",
     "~/Library/Preferences/com.hesennivas.browserer.plist",
     "~/Library/Preferences/com.hesennivas.browserer.settings.plist",
   ]
