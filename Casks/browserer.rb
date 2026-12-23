@@ -1,6 +1,6 @@
 cask "browserer" do
-  version "0.0.1-20261220221908"
-  sha256 "cf3c25ff6ce84ee524ff56e6dba6ef8dc9fc9f24c4e217d719ffb0725c13abc8"
+  version "0.0.1-20261223211849"
+  sha256 "2c234d77d035d05e0fec0d3dc581dcfad3b21833065e96959e00757a125a0d98"
 
   url "https://github.com/hesennivas/browserer/releases/download/v#{version}/Browserer-#{version}.dmg"
   name "browserer"
